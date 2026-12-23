@@ -1,0 +1,46 @@
+{
+  "name": "Book Fetcher",
+  "sources": [
+    {
+      "id": "anarchistlibraries-fr",
+      "name": "Bibliothèque anarchiste",
+      "description": "Anarchisme et communisme libertaire : Bakounine, Kropotkine, Malatesta…",
+      "version": 1,
+      "languages": ["fr"],
+      "formats": ["EPUB"],
+      "domains": ["fr.anarchistlibraries.net"],
+      "type": "opds",
+      "search": "https://fr.anarchistlibraries.net/opds/search?query={query}"
+    },
+    {
+      "id": "ebooksgratuits",
+      "name": "Ebooks libres et gratuits",
+      "description": "Classiques de la littérature et de la pensée en français",
+      "version": 1,
+      "languages": ["fr"],
+      "formats": ["EPUB", "PDF"],
+      "domains": ["ebooksgratuits.com"],
+      "type": "opds",
+      "search": "https://www.ebooksgratuits.com/opds/feed.php?mode=search&query={query}"
+    },
+    {
+      "id": "wikisource-fr",
+      "name": "Wikisource",
+      "description": "Textes du domaine public ou sous licence libre, relus par des bénévoles",
+      "version": 1,
+      "languages": ["fr"],
+      "formats": ["EPUB"],
+      "domains": ["fr.wikisource.org", "ws-export.wmcloud.org"],
+      "type": "search-json",
+      "search": "https://fr.wikisource.org/w/api.php?action=query&list=search&srnamespace=0&srlimit=50&format=json&srsearch={query}",
+      "rows": "/query/search",
+      "fields": {
+        "title": "/title|root",
+        "link": "https://fr.wikisource.org/wiki/{/title|root}",
+        "files": [
+          { "value": "https://ws-export.wmcloud.org/?format=epub&lang=fr&page={/title|root}", "format": "EPUB" }
+        ]
+      }
+    }
+  ]
+}
