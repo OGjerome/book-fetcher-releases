@@ -2,6 +2,71 @@
   "name": "Book Fetcher",
   "sources": [
     {
+      "id": "openlibrary",
+      "name": "Open Library / Internet Archive",
+      "description": "Livres du domaine public numérisés par Internet Archive, dans toutes les langues",
+      "version": 1,
+      "languages": [],
+      "formats": ["EPUB"],
+      "domains": ["openlibrary.org", "archive.org"],
+      "type": "search-json",
+      "search": "https://openlibrary.org/search.json?q={query}&fields=key,title,author_name,ia,ebook_access&limit={limit}",
+      "rows": "/docs",
+      "where": { "/ebook_access": "public" },
+      "fields": {
+        "id": "/key|last",
+        "title": "/title",
+        "author": "/author_name/0",
+        "link": "https://openlibrary.org/works/{/key|last}"
+      },
+      "page": {
+        "addresses": ["https://archive.org/download/{/ia/0}/", "https://archive.org/download/{/ia/1}/"],
+        "files": [{ "value": "a[href$='.epub']:not([href$='_lcp.epub'])" }]
+      },
+      "byLanguage": {
+        "*": {
+          "search": "https://openlibrary.org/search.json?q={query}%20language:{language3}%20ebook_access:public%20-edition.language:eng&fields=key,title,author_name,editions,editions.title,editions.ia,editions.ebook_access,editions.language&limit={limit}",
+          "where": { "/editions/docs/0/ebook_access": "public", "/editions/docs/0/language/0": "{language3}" },
+          "fields": {
+            "id": "/key|last",
+            "title": "/editions/docs/0/title",
+            "author": "/author_name/0",
+            "language": "/editions/docs/0/language/0",
+            "link": "https://openlibrary.org/works/{/key|last}"
+          },
+          "page": {
+            "addresses": [
+              "https://archive.org/download/{/editions/docs/0/ia/0}/",
+              "https://archive.org/download/{/editions/docs/0/ia/1}/"
+            ],
+            "files": [{ "value": "a[href$='.epub']:not([href$='_lcp.epub'])" }]
+          }
+        },
+        "en": {
+          "search": "https://openlibrary.org/search.json?q={query}%20language:eng%20ebook_access:public&fields=key,title,author_name,editions,editions.title,editions.ia,editions.ebook_access,editions.language&limit={limit}"
+        }
+      }
+    },
+    {
+      "id": "uqac",
+      "name": "Les Classiques des sciences sociales (UQAC / UQAM)",
+      "description": "Textes de sciences sociales et de philosophie, dont Marx, Engels et Durkheim",
+      "version": 1,
+      "languages": ["fr"],
+      "formats": ["PDF", "DOC", "RTF", "EPUB"],
+      "domains": ["api.crossref.org", "uqac.ca", "uqam.ca"],
+      "type": "search-json",
+      "search": "https://api.crossref.org/works?query={query}&filter=prefix:10.1522&rows={limit}",
+      "rows": "/message/items",
+      "fields": {
+        "id": "/DOI",
+        "title": "/title/0",
+        "author": "{/author/0/given} {/author/0/family}",
+        "link": "/resource/primary/URL"
+      },
+      "page": { "files": [{ "value": "a[href]" }] }
+    },
+    {
       "id": "anarchistlibraries-fr",
       "name": "Bibliothèque anarchiste",
       "description": "Anarchisme et communisme libertaire : Bakounine, Kropotkine, Malatesta…",
