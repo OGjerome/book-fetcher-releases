@@ -106,6 +106,17 @@
           { "value": "https://ws-export.wmcloud.org/?format=epub&lang=fr&page={/title|root}", "format": "EPUB" }
         ]
       }
+    },
+    {
+      "id": "marxists-fr",
+      "name": "Archive Internet des marxistes",
+      "description": "Textes libres de droits de Lafargue, Guesde, Blanqui, Deville et Jaurès",
+      "version": 1,
+      "languages": ["fr"],
+      "formats": ["EPUB"],
+      "domains": ["marxists.org"],
+      "type": "list",
+      "books": "marxists-fr.json"
     }
   ]
 }
