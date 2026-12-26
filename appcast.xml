@@ -3,13 +3,13 @@
   <channel>
     <title>Book Fetcher</title>
     <item>
-      <title>0.1.6</title>
-      <pubDate>Sat, 26 Dec 2026 13:03:03 +0000</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <title>0.1.7</title>
+      <pubDate>Sat, 26 Dec 2026 13:04:40 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/OGjerome/book-fetcher-releases/releases/download/v0.1.6/BookFetcher-0.1.6-mac.zip" length="2643237"
-        type="application/octet-stream" sparkle:edSignature="eThEU1qsVNoPpgU3BFOtGFKLQouuA7k7QQcWPyeWUlzlWFY4cuXQjhR/fkSQmDLGZ/w4Xk2y5M3BR0+U6/9KBw=="/>
+      <enclosure url="https://github.com/OGjerome/book-fetcher-releases/releases/download/v0.1.7/BookFetcher-0.1.7-mac.zip" length="2680608"
+        type="application/octet-stream" sparkle:edSignature="pJWSkr0V6FEMNlkGFgY2y/dypJcCgen4hUG9FtNEk+GjWrn6ccA/ORtE/l/PHv2BtYn9oGadfC40Jl3uh9D3CA=="/>
     </item>
   </channel>
 </rss>

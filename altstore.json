@@ -16,6 +16,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "7",
+          "date": "2026-12-26T13:04:40Z",
+          "downloadURL": "https://github.com/OGjerome/book-fetcher-releases/releases/download/v0.1.7/BookFetcher-0.1.7.ipa",
+          "size": 792132,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "6",
           "date": "2026-12-26T13:03:03Z",
