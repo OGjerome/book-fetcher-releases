@@ -110,8 +110,8 @@
     {
       "id": "marxists-fr",
       "name": "Archive Internet des marxistes",
-      "description": "Textes libres de droits de Lafargue, Guesde, Blanqui, Deville et Jaurès",
-      "version": 1,
+      "description": "Marx, Engels, Lénine, Luxemburg et d'autres : le livre, ou l'adresse de sa page à ajouter",
+      "version": 2,
       "languages": ["fr"],
       "formats": ["EPUB"],
       "domains": ["marxists.org"],
