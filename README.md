@@ -22,3 +22,8 @@ The app tells you when a new version is out. Install it from the same source.
 3. Go to System Settings > Privacy & Security and click **Open Anyway**.
 
 After that, the app looks for a new version once a day and offers to install it.
+
+## Sources
+
+[`sources/index.json`](sources/index.json) is the list of the sources that a Book Fetcher server can install. Each one only
+describes how to search a site that belongs to someone else.
